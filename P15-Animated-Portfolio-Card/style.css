@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card {
+    width: min(100%, 350px);
+    padding: 40px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px #0003;
+    transition: transform 0.4s, box-shadow 0.4s;
+    animation: fadeIn 1s ease-out;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 25px 50px #0005;
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    transition: transform 0.5s;
+}
+
+.card:hover .avatar {
+    transform: rotate(360deg);
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.role {
+    color: #764ba2;
+    font-weight: bold;
+}
+
+.description {
+    margin: 18px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.skills span {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #f0eafa;
+    color: #764ba2;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #764ba2;
+    color: white;
+    transform: translateY(-3px);
+}
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background: #764ba2;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #667eea;
+    transform: scale(1.1);
+}
+
+button:focus-visible {
+    outline: 3px solid #333;
+    outline-offset: 4px;
+}
+
+#message:not(:empty) {
+    margin-top: 16px;
+    color: #764ba2;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
